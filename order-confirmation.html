@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Confirmed — Clothr</title>
+  <meta name="description" content="Your Clothr order has been placed successfully.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="announce-bar">Your order is confirmed and being prepared for dispatch.</div>
+
+<nav class="nav scrolled" role="navigation">
+  <a href="index.html" class="nav-logo">CLOT<span class="logo-dot">H</span>R</a>
+  <ul class="nav-links">
+    <li><a href="products.html" class="nav-link">Collections</a></li>
+    <li><a href="wishlist.html" class="nav-link">Wishlist</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-icon-btn" data-open-cart><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg><span class="cart-count">0</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="products.html" class="mobile-nav-link">Collections</a>
+  <a href="index.html" class="mobile-nav-link">Home</a>
+</div>
+
+<!-- Main Order Page -->
+<main class="order-page" id="order-confirmation-page">
+  <div class="container">
+
+    <!-- Success Header -->
+    <div class="order-success-header reveal">
+      <div class="checkmark-wrap" aria-label="Order confirmed">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h1>Order Placed<br><span style="color:var(--accent)">Successfully</span></h1>
+      <p style="margin-top:12px">Thank you for shopping with Clothr. Your order has been confirmed and will be shipped soon.</p>
+      <div class="email-confirm" style="max-width:480px;margin:20px auto 0">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        A confirmation email has been sent to your registered email address.
+      </div>
+    </div>
+
+    <!-- Content Grid -->
+    <div class="order-grid">
+
+      <!-- Left Column -->
+      <div>
+
+        <!-- Delivery Tracking -->
+        <div class="order-card reveal">
+          <h2 class="order-card-title">Delivery Tracking</h2>
+          <div class="tracking-bar">
+            <div class="tracking-steps">
+              <div class="tracking-step completed">
+                <div class="tracking-dot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <p class="tracking-step-label">Order<br>Confirmed</p>
+              </div>
+              <div class="tracking-step active">
+                <div class="tracking-dot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                </div>
+                <p class="tracking-step-label">Being<br>Packed</p>
+              </div>
+              <div class="tracking-step">
+                <div class="tracking-dot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 17H2a3 3 0 0 0 3-3V9l3-6h8l3 6v5a3 3 0 0 0 3 3z"/><line x1="2" y1="17" x2="22" y2="17"/></svg>
+                </div>
+                <p class="tracking-step-label">Shipped</p>
+              </div>
+              <div class="tracking-step">
+                <div class="tracking-dot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <p class="tracking-step-label">Out for<br>Delivery</p>
+              </div>
+              <div class="tracking-step">
+                <div class="tracking-dot">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                </div>
+                <p class="tracking-step-label">Delivered</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Items -->
+        <div class="order-card reveal">
+          <h2 class="order-card-title">Items Ordered</h2>
+          <div id="order-items-list"></div>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="order-cta-buttons reveal">
+          <a href="products.html" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+            Continue Shopping
+          </a>
+          <button class="btn btn-outline" onclick="Cart.notify('Order tracking link sent to your email')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Track Order
+          </button>
+          <button class="btn btn-ghost" onclick="Cart.notify('Invoice download started')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download Invoice
+          </button>
+        </div>
+
+        <!-- Recommended Products -->
+        <div style="margin-top:60px" class="reveal">
+          <div class="section-header" style="margin-bottom:32px">
+            <p class="label">You Might Also Like</p>
+            <h2 class="section-title" style="font-size:clamp(32px,4vw,60px)">RECOMMENDED <span class="accent">FOR YOU</span></h2>
+          </div>
+          <div class="products-grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))" id="order-recommended"></div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div>
+
+        <!-- Order Summary Card -->
+        <div class="order-card reveal">
+          <h2 class="order-card-title">Order Summary</h2>
+          <div class="order-meta-row">
+            <span class="order-meta-label">Order ID</span>
+            <span class="order-meta-value highlight" id="order-id">CLT4X8K2P</span>
+          </div>
+          <div class="order-meta-row">
+            <span class="order-meta-label">Order Date</span>
+            <span class="order-meta-value" id="order-date">—</span>
+          </div>
+          <div class="order-meta-row">
+            <span class="order-meta-label">Est. Delivery</span>
+            <span class="order-meta-value" id="order-delivery">—</span>
+          </div>
+          <div class="order-meta-row">
+            <span class="order-meta-label">Payment</span>
+            <span class="order-meta-value" id="order-payment">UPI</span>
+          </div>
+          <div class="order-meta-row">
+            <span class="order-meta-label">Ship To</span>
+            <span class="order-meta-value" style="text-align:right;max-width:200px;font-size:0.8rem" id="order-address">—</span>
+          </div>
+        </div>
+
+        <!-- Price Breakdown -->
+        <div class="order-card reveal">
+          <h2 class="order-card-title">Price Breakdown</h2>
+          <div class="order-meta-row">
+            <span class="order-meta-label">Subtotal</span>
+            <span class="order-meta-value" id="order-subtotal">—</span>
+          </div>
+          <div class="order-meta-row">
+            <span class="order-meta-label">Shipping</span>
+            <span class="order-meta-value" style="color:#16a34a" id="order-shipping">FREE</span>
+          </div>
+          <div class="order-meta-row">
+            <span class="order-meta-label">Tax (5% GST)</span>
+            <span class="order-meta-value" id="order-tax">—</span>
+          </div>
+          <div style="border-top:1px solid var(--border);margin:8px 0;padding-top:12px;display:flex;justify-content:space-between;align-items:center">
+            <span style="font-family:var(--font-head);font-weight:700;color:var(--white)">Total Paid</span>
+            <span style="font-family:var(--font-mono);font-size:1.25rem;font-weight:700;color:var(--accent)" id="order-total">—</span>
+          </div>
+        </div>
+
+        <!-- Customer Support -->
+        <div class="order-support-card reveal">
+          <h2 class="order-card-title">Need Help?</h2>
+          <p style="color:var(--text-2);font-size:0.875rem;margin-bottom:4px">Our support team is available 9AM – 9PM, 7 days a week.</p>
+          <div class="order-support-links">
+            <a href="#" class="order-support-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              Help Center
+            </a>
+            <a href="#" class="order-support-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Contact Support
+            </a>
+            <a href="#" class="order-support-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.51"/></svg>
+              Return & Exchange Policy
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer" style="margin-top:60px">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-logo">CLOT<span class="accent">H</span>R</div>
+        <p class="footer-tagline">Be The Way You Are</p>
+        <p>Premium men's casual wear for the modern generation. Crafted with intention, worn with confidence.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .89-.57 2.24-.87 3.49-.25 1.04.51 1.89 1.53 1.89 1.84 0 3.08-2.37 3.08-5.17 0-2.14-1.44-3.64-3.5-3.64-2.38 0-3.78 1.79-3.78 3.63 0 .72.28 1.48.62 1.9.07.08.08.15.06.23-.06.26-.2.84-.23.96-.04.14-.12.18-.27.11-1-.47-1.63-1.92-1.63-3.09 0-2.51 1.82-4.82 5.25-4.82 2.76 0 4.9 1.96 4.9 4.59 0 2.74-1.72 4.94-4.12 4.94-.8 0-1.56-.42-1.82-.91l-.5 1.86c-.18.69-.66 1.55-.98 2.08.74.23 1.52.35 2.33.35 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <nav class="footer-links">
+          <a href="products.html">All Products</a>
+          <a href="products.html?tag=newarrival">New Arrivals</a>
+          <a href="products.html?tag=bestseller">Best Sellers</a>
+          <a href="products.html?tag=limited">Limited Edition</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <nav class="footer-links">
+          <a href="#">Shipping Policy</a>
+          <a href="#">Return & Exchange</a>
+          <a href="#">Track Order</a>
+          <a href="#">Contact Support</a>
+        </nav>
+      </div>
+      <div class="footer-col">
+        <h4>Brand</h4>
+        <nav class="footer-links">
+          <a href="index.html#about">About Clothr</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="login.html">My Account</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Clothr. All rights reserved. Built with precision in India.</p>
+      <div class="footer-payments">
+        <span class="payment-icon">UPI</span>
+        <span class="payment-icon">VISA</span>
+        <span class="payment-icon">MC</span>
+        <span class="payment-icon">RuPay</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart Drawer -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-drawer" id="cart-drawer">
+  <div class="cart-drawer-header">
+    <h2 class="cart-drawer-title">Your Cart</h2>
+    <button class="cart-close-btn" id="cart-close-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+  </div>
+  <div class="cart-items" id="cart-items-list"></div>
+  <div class="cart-drawer-footer">
+    <div class="cart-subtotal"><span>Subtotal</span><span class="total-price" id="cart-subtotal">₹0</span></div>
+    <a href="cart.html" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:10px">View Cart</a>
+    <a href="checkout.html" class="btn btn-primary" style="width:100%;justify-content:center">Checkout</a>
+  </div>
+</aside>
+<div class="modal-overlay" id="quickview-overlay"></div>
+<div id="toast"><div class="toast-dot"></div><span class="toast-msg"></span></div>
+
+<script src="js/products-data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

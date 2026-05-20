@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All — Clothr | Premium Men's Casual Wear</title>
+  <meta name="description" content="Shop the full Clothr collection — oversized tees, premium shirts, cargo pants, co-ord sets, hoodies, denim and jackets. Free shipping above ₹999.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announce-bar">Free Shipping on Orders Above ₹999 &nbsp;·&nbsp; Use Code <strong>CLOTHR10</strong> for 10% Off</div>
+
+<!-- Navigation -->
+<nav class="nav scrolled" role="navigation">
+  <a href="index.html" class="nav-logo">CLOT<span class="logo-dot">H</span>R</a>
+  <ul class="nav-links">
+    <li><a href="products.html" class="nav-link active">Collections</a></li>
+    <li><a href="products.html?tag=newarrival" class="nav-link">New Arrivals</a></li>
+    <li><a href="products.html?tag=limited" class="nav-link">Limited</a></li>
+    <li><a href="index.html#about" class="nav-link">About</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-icon-btn" data-open-search aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+    <a href="wishlist.html" class="nav-icon-btn" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg><span class="wishlist-count">0</span></a>
+    <button class="nav-icon-btn" data-open-cart aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg><span class="cart-count">0</span></button>
+    <a href="login.html" class="nav-icon-btn" aria-label="Account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="products.html" class="mobile-nav-link">Collections</a>
+  <a href="products.html?tag=newarrival" class="mobile-nav-link">New Arrivals</a>
+  <a href="products.html?tag=limited" class="mobile-nav-link">Limited</a>
+  <a href="index.html#about" class="mobile-nav-link">About</a>
+  <a href="login.html" class="mobile-nav-link">Account</a>
+</div>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span>›</span><span style="color:var(--text)">Shop</span></nav>
+    <p class="label" style="margin-bottom:8px">SS 2025 Collection</p>
+    <h1 class="section-title">ALL <span class="accent">STYLES</span></h1>
+    <p style="color:var(--text-2);margin-top:12px;font-size:0.875rem">Crafted for the modern man. Elevated everyday essentials.</p>
+  </div>
+</div>
+
+<!-- Category Filter Bar -->
+<div style="background:var(--bg-2);border-bottom:1px solid var(--border);padding:16px 0;overflow-x:auto">
+  <div class="container">
+    <div style="display:flex;gap:8px;align-items:center;white-space:nowrap;flex-wrap:wrap">
+      <button class="tab-btn active" data-filter-cat="all" style="white-space:nowrap">All</button>
+      <button class="tab-btn" data-filter-cat="oversized-tshirts" style="white-space:nowrap">Oversized Tees</button>
+      <button class="tab-btn" data-filter-cat="premium-shirts" style="white-space:nowrap">Premium Shirts</button>
+      <button class="tab-btn" data-filter-cat="cargo-pants" style="white-space:nowrap">Cargo Pants</button>
+      <button class="tab-btn" data-filter-cat="coord-sets" style="white-space:nowrap">Co-ord Sets</button>
+      <button class="tab-btn" data-filter-cat="denim" style="white-space:nowrap">Denim</button>
+      <button class="tab-btn" data-filter-cat="hoodies" style="white-space:nowrap">Hoodies</button>
+      <button class="tab-btn" data-filter-cat="jackets" style="white-space:nowrap">Jackets</button>
+      <button class="tab-btn" data-filter-cat="basic-tees" style="white-space:nowrap">Basic Tees</button>
+    </div>
+  </div>
+</div>
+
+<!-- Main Content -->
+<section class="section-sm">
+  <div class="container">
+    <!-- Toolbar -->
+    <div class="products-toolbar">
+      <span class="products-count" id="products-count">Loading...</span>
+      <div style="display:flex;gap:12px;align-items:center">
+        <div class="view-toggle">
+          <button class="view-btn active" title="Grid view" aria-label="Grid view">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </button>
+          <button class="view-btn" title="Large grid" aria-label="Large grid view">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="9.5" height="9.5"/><rect x="14.5" y="3" width="9.5" height="9.5"/><rect x="3" y="14.5" width="9.5" height="9.5"/><rect x="14.5" y="14.5" width="9.5" height="9.5"/></svg>
+          </button>
+        </div>
+        <select class="sort-select" id="sort-select" aria-label="Sort products">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="rating">Top Rated</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="products-grid" id="products-main-grid"></div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter-section">
+  <div class="newsletter-inner">
+    <p class="label" style="text-align:center;margin-bottom:12px">Stay in the Loop</p>
+    <h2 class="heading-md" style="text-align:center">GET EARLY ACCESS TO DROPS</h2>
+    <form class="newsletter-form" novalidate>
+      <input class="newsletter-input" type="email" placeholder="Your email address" aria-label="Email address" required>
+      <button class="newsletter-btn" type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-brand-logo">CLOT<span class="accent">H</span>R</div>
+        <p class="footer-tagline">Be The Way You Are</p>
+        <p>Premium men's casual wear for the modern generation.</p>
+        <div class="footer-social">
+          <a href="#" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" class="social-btn" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.18-.77 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .89-.57 2.24-.87 3.49-.25 1.04.51 1.89 1.53 1.89 1.84 0 3.08-2.37 3.08-5.17 0-2.14-1.44-3.64-3.5-3.64-2.38 0-3.78 1.79-3.78 3.63 0 .72.28 1.48.62 1.9.07.08.08.15.06.23-.06.26-.2.84-.23.96-.04.14-.12.18-.27.11-1-.47-1.63-1.92-1.63-3.09 0-2.51 1.82-4.82 5.25-4.82 2.76 0 4.9 1.96 4.9 4.59 0 2.74-1.72 4.94-4.12 4.94-.8 0-1.56-.42-1.82-.91l-.5 1.86c-.18.69-.66 1.55-.98 2.08.74.23 1.52.35 2.33.35 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><nav class="footer-links"><a href="products.html">All Products</a><a href="products.html?tag=newarrival">New Arrivals</a><a href="products.html?tag=bestseller">Best Sellers</a><a href="products.html?tag=limited">Limited Edition</a></nav></div>
+      <div class="footer-col"><h4>Help</h4><nav class="footer-links"><a href="#">Shipping Policy</a><a href="#">Return & Exchange</a><a href="#">Size Guide</a><a href="#">Contact Us</a></nav></div>
+      <div class="footer-col"><h4>Brand</h4><nav class="footer-links"><a href="index.html#about">About Clothr</a><a href="#">Privacy Policy</a><a href="#">Terms & Conditions</a><a href="login.html">My Account</a></nav></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Clothr. All rights reserved.</p>
+      <div class="footer-payments"><span class="payment-icon">UPI</span><span class="payment-icon">VISA</span><span class="payment-icon">MC</span><span class="payment-icon">RuPay</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart Drawer -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-drawer" id="cart-drawer">
+  <div class="cart-drawer-header">
+    <h2 class="cart-drawer-title">Your Cart</h2>
+    <button class="cart-close-btn" id="cart-close-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+  </div>
+  <div class="cart-items" id="cart-items-list"></div>
+  <div class="cart-drawer-footer">
+    <div class="cart-subtotal"><span>Subtotal</span><span class="total-price" id="cart-subtotal">₹0</span></div>
+    <a href="cart.html" class="btn btn-outline" style="width:100%;justify-content:center;margin-bottom:10px">View Cart</a>
+    <a href="checkout.html" class="btn btn-primary" style="width:100%;justify-content:center">Checkout</a>
+    <p class="cart-note">Free shipping on orders above ₹999</p>
+  </div>
+</aside>
+<div class="modal-overlay" id="quickview-overlay"></div>
+<div class="search-overlay" id="search-overlay">
+  <button class="search-close" id="search-close-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg> Close</button>
+  <div class="search-input-wrap"><input class="search-input" id="search-input" type="text" placeholder="Search styles..." autocomplete="off"></div>
+  <div class="search-results" id="search-results"></div>
+</div>
+<div id="toast"><div class="toast-dot"></div><span class="toast-msg"></span></div>
+
+<script src="js/products-data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
